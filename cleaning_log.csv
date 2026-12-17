@@ -1,0 +1,11 @@
+check,property,severity,detail,action
+Duplicate / variant merged,Hindi News:Aaj Tak Live TV App,Info,"2 source rows (name variants): row 4 'Hindi News:Aaj Tak Live TV App' [OTT, CPM 110, users 1,50,00,000]; row 31 'aajtak.in' [Web, CPM 70, users 7,00,00,000]",Merged into one property; all original values kept in the audit columns
+Merged variants disagree on users,Hindi News:Aaj Tak Live TV App,Warning,"values: 15,000,000, 70,000,000",Largest value used as a conservative unique-audience figure (summing would double count shared users)
+Merged variants disagree on CPM,Hindi News:Aaj Tak Live TV App,Info,"CPM by listing: OTT ₹110, Web ₹70",Lowest listed CPM used as the entry price (an average would match no real price); all values kept in the audit column
+CPM outlier,Hindi News:Aaj Tak Live TV App,Warning,CPM ₹70 - far outside the range of other OTT properties (median ₹155),"Kept as listed but flagged on screen, in the export and in the CPM KPI note; verify before planning"
+CPM outlier,Sun NXT - Live TV & Movies,Warning,CPM ₹245 - far outside the range of other OTT properties (median ₹155),"Kept as listed but flagged on screen, in the export and in the CPM KPI note; verify before planning"
+CPM outlier,Plex: Find Movies & TV Shows,Warning,CPM ₹265 - far outside the range of other OTT properties (median ₹155),"Kept as listed but flagged on screen, in the export and in the CPM KPI note; verify before planning"
+CPM outlier,SAMSUNG TV PLUS,Warning,CPM ₹330 - far outside the range of other CTV properties (median ₹220),"Kept as listed but flagged on screen, in the export and in the CPM KPI note; verify before planning"
+"Same brand, kept separate",JioHotstar (OTT)  ↔  JioHotstar (CTV),Info,same brand listed as CTV and non-CTV,"Not merged: CTV has its own rate card, device and audience"
+"Same brand, kept separate","ZEE5: Movies, TV Shows, Series (OTT)  ↔  ZEE5: Movies, TV Shows, Series (CTV)",Info,same brand listed as CTV and non-CTV,"Not merged: CTV has its own rate card, device and audience"
+"Same brand, kept separate",JioTV+: LiveTV & OTTs  ↔  Jiotv+,Info,same brand listed as CTV and non-CTV,"Not merged: CTV has its own rate card, device and audience"
